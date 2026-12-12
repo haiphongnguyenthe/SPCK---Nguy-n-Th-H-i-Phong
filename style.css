@@ -1,0 +1,8 @@
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif,}
+.navbar { background: rgba(8, 70, 36, 0.92); }
+.hero {
+  min-height: 100vh;
+  background: linear-gradient(rgba(14, 99, 102, 0.7)), url('https://images.hdqwalls.com/download/lakes-bq-1366x768.jpg')}  
+.hero h1 { font-size: 60px}
+.hero p { font-size: 30px}
+section div h1 {padding-bottom: 40px}
