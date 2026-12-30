@@ -145,6 +145,7 @@ body {
 @media (max-width: 700px) {
     .auth-container {
         flex-direction: column;
+        position: relative;
     }
 
     .auth-image {
@@ -157,5 +158,42 @@ body {
 
     .auth-form {
         padding: 35px 25px;
+    }
+}
+
+.back-home {
+    position: absolute;
+    top: 20px;
+    left: 25px;
+    z-index: 10;
+
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    color: white;
+    background: rgba(0, 0, 0, 0.35);
+
+    padding: 10px 16px;
+    border-radius: 25px;
+
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+
+    transition: 0.3s;
+}
+
+.back-home:hover {
+    color: white;
+    background: rgba(0, 0, 0, 0.6);
+    transform: translateX(-4px);
+}
+
+@media (max-width: 700px) {
+    .back-home {
+        top: 15px;
+        left: 15px;
+        font-size: 12px;
     }
 }
